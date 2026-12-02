@@ -1478,7 +1478,7 @@ test.describe('admin shell', () => {
 
         await anonPage.goto('/');
         await expect(anonPage.locator('img[alt="EmailEngine"]')).toBeVisible();
-        await expect(anonPage.locator('a.btn', { hasText: 'Manage EmailEngine' })).toBeVisible();
+        await expect(anonPage.locator('a.btn', { hasText: 'Manage Seedlink' })).toBeVisible();
         await expect(anonPage.getByText(/Postal Systems/)).toBeVisible();
 
         await anonPage.goto('/license.html');

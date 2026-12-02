@@ -64,7 +64,7 @@
       }
     ]
   },
-  "description": "Monitoring dashboard for EmailEngine - email API gateway. Tracks worker health, API usage, webhook delivery, queue processing, IMAP connections, and Redis performance.",
+  "description": "Monitoring dashboard for Seedlink - email API gateway. Tracks worker health, API usage, webhook delivery, queue processing, IMAP connections, and Redis performance.",
   "editable": true,
   "fiscalYearStartMonth": 0,
   "graphTooltip": 1,
